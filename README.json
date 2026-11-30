@@ -17,11 +17,11 @@
                 "id": 238514517,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T11:50:06Z",
+                "last_commit": "2026-11-30T03:54:10Z",
                 "open_issues": 32,
                 "owner": "tsparticles",
                 "repo": "tsparticles",
-                "stars": 9137,
+                "stars": 9139,
                 "topics": [
                   "2d",
                   "angular",
@@ -63,7 +63,7 @@
                 "open_issues": 17,
                 "owner": "rgab1508",
                 "repo": "PixelCraft",
-                "stars": 1542,
+                "stars": 1543,
                 "topics": [
                   "canvas",
                   "canvas-api",
@@ -331,7 +331,7 @@
                 "open_issues": 26,
                 "owner": "d3",
                 "repo": "d3",
-                "stars": 114041,
+                "stars": 114052,
                 "topics": [
                   "chart",
                   "charts",
@@ -355,11 +355,11 @@
                 "id": 8843683,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:29:51Z",
-                "open_issues": 511,
+                "last_commit": "2026-11-29T16:47:58Z",
+                "open_issues": 502,
                 "owner": "chartjs",
                 "repo": "Chart.js",
-                "stars": 67834,
+                "stars": 67836,
                 "topics": [
                   "canvas",
                   "chart",
@@ -383,11 +383,11 @@
                 "id": 1338813,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T11:04:18Z",
+                "last_commit": "2026-11-30T01:48:34Z",
                 "open_issues": 5,
                 "owner": "paperjs",
                 "repo": "paper.js",
-                "stars": 15218,
+                "stars": 15220,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:55:18.453Z"
@@ -408,7 +408,7 @@
                 "open_issues": 5,
                 "owner": "konvajs",
                 "repo": "konva",
-                "stars": 15059,
+                "stars": 15075,
                 "topics": [
                   "animation",
                   "canvas",
@@ -442,7 +442,7 @@
                 "open_issues": 55,
                 "owner": "metafizzy",
                 "repo": "zdog",
-                "stars": 10732,
+                "stars": 10734,
                 "topics": [
                   "3d",
                   "canvas",
@@ -463,7 +463,7 @@
                 "id": 9185758,
                 "language": "TypeScript",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T15:14:49Z",
+                "last_commit": "2026-11-29T19:07:35Z",
                 "open_issues": 392,
                 "owner": "ecomfe",
                 "repo": "zrender",
@@ -515,7 +515,7 @@
                 "open_issues": 17,
                 "owner": "drawcall",
                 "repo": "Proton",
-                "stars": 2577,
+                "stars": 2587,
                 "topics": [
                   "canvas",
                   "js-particle",
@@ -707,11 +707,11 @@
                 "id": 576201,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T20:09:24Z",
-                "open_issues": 403,
+                "last_commit": "2026-11-29T18:50:04Z",
+                "open_issues": 407,
                 "owner": "mrdoob",
                 "repo": "three.js",
-                "stars": 119670,
+                "stars": 119802,
                 "topics": [
                   "3d",
                   "augmented-reality",
@@ -781,7 +781,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:43:00.112Z",
+    "last_updated": "2026-11-30T04:11:34.411Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome HTML5 Canvas with examples, related articles and posts.",
